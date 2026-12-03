@@ -1,0 +1,312 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f0;
+    color: #344b3b;
+    line-height: 1.7;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(
+        rgba(255,255,255,0.55),
+        rgba(255,255,255,0.55)
+    ), url("images/lotus.webp");
+
+    background-size: cover;
+    background-position: center;
+
+    text-align: center;
+    padding: 70px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    color: #245c45;
+}
+
+header p {
+    font-size: 18px;
+    color: #344b3b;
+}
+
+/* Navigation */
+
+nav {
+    background: #58745e;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #dcebd4;
+}
+
+/* Welcome */
+
+.welcome {
+    background: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin: 35px auto;
+    max-width: 950px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.welcome h2 {
+    font-size: 32px;
+    color: #245c45;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+/* Button */
+
+.btn {
+    display: inline-block;
+    background: #58745e;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #245c45;
+}
+
+/* Topics */
+
+.topics {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.topics h2,
+.nature h2,
+.contact h2 {
+    font-size: 30px;
+    color: #245c45;
+    margin-bottom: 30px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #58745e;
+    margin-bottom: 12px;
+}
+
+/* Nature */
+
+.nature {
+    background: #e7eee3;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.nature-image {
+    width: 80%;
+    max-width: 850px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 20px auto;
+    display: block;
+}
+
+.nature p {
+    max-width: 850px;
+    margin: 15px auto 30px;
+    font-size: 17px;
+}
+
+/* Contact */
+
+.contact {
+    background: white;
+    text-align: center;
+    padding: 50px 20px;
+    margin: 30px auto;
+}
+
+/* Footer */
+
+footer {
+    background: #58745e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    .welcome h2 {
+        font-size: 25px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .nature-image {
+        width: 100%;
+        height: 250px;
+    }
+}
+
+/* Psychology Page */
+
+.psychology-content {
+    padding: 45px 20px;
+    text-align: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.psychology-content h2 {
+    color: #245c45;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.psychology-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: auto;
+}
+
+.psychology-content .card-container {
+    margin-top: 25px;
+}
+
+nav a {
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #dcebd4;
+    text-decoration: underline;
+}
+
+.psychology-content .card {
+    min-height: 180px;
+}
+/* Psychology Page Background */
+body.psychology-page {
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.65),
+        rgba(255, 255, 255, 0.65)
+    ), url("images/mind.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+/* Mindfulness Page Background */
+body.mindfulness-page {
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.65),
+        rgba(255, 255, 255, 0.65)
+    ), url("images/lake.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+/* Self Care Page Background */
+body.selfcare-page {
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.65),
+        rgba(255, 255, 255, 0.65)
+    ), url("images/meditation.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+/* Nature Page Background */
+body.nature-page {
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.65),
+        rgba(255, 255, 255, 0.65)
+    ), url("images/forest.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+/* Healing Page Background */
+body.healing-page {
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.65),
+        rgba(255, 255, 255, 0.65)
+    ), url("images/peace.avif");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
