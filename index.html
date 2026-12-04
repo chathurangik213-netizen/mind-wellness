@@ -13,6 +13,34 @@
 
 <body>
 
+<!-- Welcome Popup -->
+
+<div class="welcome-popup" id="welcomePopup">
+
+    <div class="popup-content">
+
+        <h2>🌿 Welcome!</h2>
+
+        <h3>Welcome to Mind & Wellness</h3>
+
+        <p>
+            Take Care of Your Mind,
+            Take Care of Your Life.
+        </p>
+
+        <p>
+            We are happy to have you here.
+        </p>
+
+        <button id="closePopup">Let's Explore</button>
+
+    </div>
+
+</div>
+
+    <!-- Reading Progress Bar -->
+<div id="progress-bar"></div>
+
     <!-- Header -->
     <header>
         <h1>Mind & Wellness</h1>
@@ -21,12 +49,40 @@
 
     <!-- Navigation -->
     <nav>
-        <a href="#home">Home</a>
-        <a href="#psychology">Psychology</a>
-        <a href="#wellness">Wellness</a>
-        <a href="#nature">Nature</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <a href="index.html">Home</a>
+    <a href="psychology.html">Psychology</a>
+    <a href="mindfulness.html">Mindfulness</a>
+    <a href="selfcare.html">Self Care</a>
+    <a href="#positive-thoughts">Positive Thoughts</a>
+    <a href="#wellness-tips">Wellness Tips</a>
+    <a href="#breathing">Breathing</a>
+    <a href="#mood-tracker">Mood Tracker</a>
+    <a href="#selfcare-checklist">Self-Care Checklist</a>
+    <a href="#nature">Nature</a>
+    <a href="#contact">Contact</a>
+</nav>
+<!-- Website Search Box -->
+<section class="website-search">
+
+    <h2>🔍 Explore Mind & Wellness</h2>
+
+    <p>Search for topics that support your well-being.</p>
+
+    <div class="search-container">
+        <input
+            type="text"
+            id="websiteSearch"
+            placeholder="Search topics..."
+        >
+
+        <button type="button" id="searchButton">
+            Search
+        </button>
+    </div>
+
+    <p id="searchMessage"></p>
+
+</section>
 
     <!-- Welcome Section -->
     <section class="welcome" id="home">
@@ -43,6 +99,26 @@
         </p>
 
         <a href="#psychology" class="btn">Explore More</a>
+        <!-- Nature Image Slideshow -->
+<div class="slideshow">
+
+    <img src="images/waterfall.jpg"
+         class="slide active"
+         alt="Beautiful Waterfall">
+
+    <img src="images/mountain.webp"
+         class="slide"
+         alt="Peaceful Mountains">
+
+    <img src="images/meditation.webp"
+         class="slide"
+         alt="Peaceful Meditation">
+
+    <img src="images/peace.avif"
+         class="slide"
+         alt="Peaceful Nature">
+
+</div>
 
     </section>
 
@@ -130,7 +206,259 @@
 
     </section>
 
-   
+<!-- Positive Thoughts Section -->
+
+<section class="positive-thoughts" id="positive-thoughts">
+
+    <h2>🌿 Daily Positive Thoughts</h2>
+
+    <p class="thought-intro">
+        Fill your mind with positive thoughts
+        and bring happiness into your life.
+    </p>
+
+    <div class="thought-box">
+
+        <h3 id="thought-title">Believe in Yourself</h3>
+
+        <p id="thought-text">
+            Believe in yourself. You are stronger than you think.
+        </p>
+
+        <p id="thought-count">Thought 1 of 10</p>
+
+
+    </div>
+
+</section>
+
+ <section class="breathing-section" id="breathing">
+    <h2>🌿 Mindfulness Breathing Exercise</h2>
+    <p>Take a moment to relax your mind and focus on your breathing.</p>
+
+    <div class="breathing-circle" id="breathingCircle">
+        <span id="breathingText">Ready?</span>
+    </div>
+
+    <button id="startBreathing">Start Breathing</button>
+    <button id="stopBreathing">Stop</button>
+</section>
+
+<!-- Daily Wellness Tips -->
+<section class="wellness-tips" id="wellness-tips">
+    <h2>🌿 Daily Wellness Tips</h2>
+    <p class="tips-intro">
+        Small healthy habits can make a big difference in your life.
+    </p>
+
+    <div class="tips-container">
+        <div class="tip-card">
+            <h3>💧 Stay Hydrated</h3>
+            <p>Drink enough water throughout the day to keep your body refreshed.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>😴 Get Enough Sleep</h3>
+            <p>Maintain a regular sleep routine to support your mind and body.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>🚶 Stay Active</h3>
+            <p>Enjoy a daily walk or gentle exercise to improve your well-being.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>🥗 Eat Healthy</h3>
+            <p>Choose balanced meals with fruits and vegetables.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>📵 Take a Screen Break</h3>
+            <p>Give your eyes and mind a break from digital devices.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>🌳 Spend Time in Nature</h3>
+            <p>Enjoy fresh air and peaceful natural surroundings.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>🧘 Practice Mindfulness</h3>
+            <p>Take a few quiet moments to relax and focus on the present.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>❤️ Be Kind to Yourself</h3>
+            <p>Accept yourself and celebrate your small achievements.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>👥 Stay Connected</h3>
+            <p>Spend meaningful time with family and friends.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>😊 Practice Gratitude</h3>
+            <p>Appreciate the little things that bring happiness to your life.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Self Care Checklist -->
+<section class="selfcare-checklist" id="selfcare-checklist">
+
+    <h2>🌸 My Daily Self-Care Checklist</h2>
+
+    <p>Take care of yourself with small daily habits.</p>
+
+    <div class="progress-container">
+    <h3>Your Daily Progress 🌿</h3>
+
+    <p id="progress-count">0 / 8 Completed</p>
+
+    <div class="progress-track">
+        <div id="progress-fill"></div>
+    </div>
+
+    <p id="progress-percent">0% Completed</p>
+</div>
+
+    <div class="checklist-box">
+
+        <label>
+            <input type="checkbox">
+            💧 Drink enough water
+        </label>
+
+        <label>
+            <input type="checkbox">
+            🚶 Do some exercise
+        </label>
+
+        <label>
+            <input type="checkbox">
+            📖 Read a book
+        </label>
+
+        <label>
+            <input type="checkbox">
+            🧘 Practice meditation
+        </label>
+
+        <label>
+            <input type="checkbox">
+            😴 Get enough sleep
+        </label>
+
+        <label>
+            <input type="checkbox">
+            🌳 Spend time in nature
+        </label>
+
+        <label>
+            <input type="checkbox">
+            ❤️ Practice self-love
+        </label>
+
+        <label>
+            <input type="checkbox">
+            😊 Think positive thoughts
+        </label>
+
+    </div>
+
+    <p class="checklist-message">
+        Every small step towards self-care matters! 💚
+    </p>
+
+</section>
+
+<!-- Daily Mood Tracker -->
+<section class="mood-tracker" id="mood-tracker">
+    <h2>🌸 Daily Mood Tracker</h2>
+    <p>How are you feeling today?</p>
+
+    <div class="mood-options">
+        <button class="mood-btn" data-mood="Happy">😊 Happy</button>
+        <button class="mood-btn" data-mood="Calm">😌 Calm</button>
+        <button class="mood-btn" data-mood="Sad">😔 Sad</button>
+        <button class="mood-btn" data-mood="Stressed">😟 Stressed</button>
+        <button class="mood-btn" data-mood="Tired">😴 Tired</button>
+    </div>
+
+    <p id="mood-result">Choose your mood for today.</p>
+</section>
+
+<!-- Daily Gratitude Journal -->
+<section class="gratitude-journal" id="gratitude">
+
+    <h2>🌸 My Daily Gratitude Journal</h2>
+
+    <p>Take a moment to appreciate the beautiful things in your life.</p>
+
+    <div class="gratitude-box">
+
+        <label for="gratitude1">1. What made you smile today?</label>
+        <textarea id="gratitude1" placeholder="Write here..."></textarea>
+
+        <label for="gratitude2">2. What are you thankful for today?</label>
+        <textarea id="gratitude2" placeholder="Write here..."></textarea>
+
+        <label for="gratitude3">3. What is one good thing about today?</label>
+        <textarea id="gratitude3" placeholder="Write here..."></textarea>
+
+        <button type="button" id="saveGratitude">
+            Save My Gratitude 💚
+        </button>
+
+        <p id="gratitudeMessage"></p>
+
+    </div>
+
+</section>
+<!-- Frequently Asked Questions -->
+<section class="faq-section" id="faq">
+
+    <h2>❓ Frequently Asked Questions</h2>
+
+    <p>Find answers to common questions about Mind & Wellness.</p>
+
+    <div class="faq-container">
+
+        <details class="faq-item">
+            <summary>What is Mind & Wellness?</summary>
+            <p>Mind & Wellness is a website that shares information and ideas about mental well-being, mindfulness, self-care and healthy living.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Why is mental health important?</summary>
+            <p>Mental health is important because it affects how we think, feel, behave and handle everyday challenges.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>What is mindfulness?</summary>
+            <p>Mindfulness means paying attention to the present moment with awareness and without judgment.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>How can I practice self-care?</summary>
+            <p>You can practice self-care by getting enough sleep, eating balanced meals, exercising, relaxing and spending time on activities you enjoy.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Can spending time in nature improve well-being?</summary>
+            <p>Spending time in natural surroundings can help many people relax, reduce everyday stress and feel refreshed.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Is this website a substitute for professional help?</summary>
+            <p>No. This website provides general educational information and does not replace advice or treatment from qualified mental health professionals.</p>
+        </details>
+
+    </div>
+
+</section>
+
 <!-- Nature Section -->
 <section class="nature" id="nature">
 
@@ -192,6 +520,27 @@
         feel free to contact us.
     </p>
 
+    <form id="contactForm">
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name"
+               placeholder="Enter your name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email"
+               placeholder="Enter your email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message"
+                  placeholder="Write your message"
+                  rows="5" required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+    </form>
+
     <p>
         Email:
         <a href="mailto:chathurangik213@gmail.com">
@@ -202,17 +551,59 @@
 </section>
 
 
-    <!-- Footer -->
-    <footer>
+  <!-- Professional Footer -->
+<footer class="main-footer">
 
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>🌿 Mind & Wellness</h2>
+            <p>
+                Take Care of Your Mind, Take Care of Your Life.
+                Explore a journey towards a peaceful mind
+                and a healthier lifestyle.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="psychology.html">Psychology</a>
+            <a href="mindfulness.html">Mindfulness</a>
+            <a href="selfcare.html">Self Care</a>
+            <a href="#nature">Nature</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Explore More</h3>
+            <a href="#positive-thoughts">Positive Thoughts</a>
+            <a href="#wellness-tips">Wellness Tips</a>
+            <a href="#breathing">Breathing Exercise</a>
+            <a href="#mood-tracker">Mood Tracker</a>
+            <a href="#faq">FAQ</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>Have questions or suggestions?</p>
+            <a href="mailto:chathurangik213@gmail.com">
+                chathurangik213@gmail.com
+            </a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
         <p>
-            Mind & Wellness | A Journey Towards
-            a Healthy Mind
+            © <span id="footer-year">2026</span>
+            Mind & Wellness | A Journey Towards a Healthy Mind
         </p>
+        <p>Made with ❤️ for a healthier mind and life.</p>
+    </div>
 
-        <p>© 2026 Mind & Wellness. All Rights Reserved.</p>
+</footer>
 
-    </footer>
+<script src="script.js"></script>
 
 </body>
 </html>
